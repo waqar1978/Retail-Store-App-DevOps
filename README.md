@@ -86,7 +86,7 @@ graph LR
 2. **Configure AWS**: `aws configure` with appropriate credentials
 3. **Clone Repository**: `git clone https://github.com/waqar1978/retail_store_app_devops.git`
 4. **Deploy Infrastructure**: Run Terraform in two phases (see [Getting Started](#getting-started))
-5. **Access Application**: Get load balancer URL and browse the retail store
+5. **Access Application**: Get load balancer URL and browse the retail store 
 
 ### **Required Tools**
 
